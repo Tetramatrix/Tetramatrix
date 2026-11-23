@@ -40,7 +40,7 @@ AWS-certified Senior Backend & Cloud Architect building scalable systems across 
 [![Speditionsliste](https://img.shields.io/badge/Speditionsliste-Fleet_Management_%26_Route_Optimization-059669?logo=typo3&logoColor=white)](https://tetramatrix.github.io/startmenu/speditionsliste.pdf "Speditionsplan: Logistic Engine & Route Optimization")
 
 ## 🔧 WordPress & Web Tools
-[![Dedupe](https://img.shields.io/badge/WordPress-Plugin_Dupefinder-21759B?logo=wordpress&logoColor=white)](https://tetramatrix.github.io/sdc-dupefinder/)
+[![Dedupe](https://img.shields.io/badge/WordPress-Plugin_Dedupe-21759B?logo=wordpress&logoColor=white)](https://tetramatrix.github.io/sdc-dupefinder/)
 [![Fashionreps](https://img.shields.io/badge/Fashionreps-Website-EC4899?logo=github&logoColor=white)](https://tetramatrix.github.io/fashionreps)
 [![Watchexchange](https://img.shields.io/badge/Watchexchange-Website-D97706?logo=github&logoColor=white)](https://tetramatrix.github.io/watchexchange)
 

@@ -44,7 +44,7 @@ AWS-certified Senior Backend & Cloud Architect building scalable systems across 
 [![Fashionreps](https://img.shields.io/badge/Fashionreps-Website-EC4899?logo=github&logoColor=white)](https://tetramatrix.github.io/fashionreps)
 [![Watchexchange](https://img.shields.io/badge/Watchexchange-Website-D97706?logo=github&logoColor=white)](https://tetramatrix.github.io/watchexchange)
 
-[![I Ging](https://img.shields.io/badge/I%20Ging-Website-663399?logo=book&logoColor=white)](https://tetramatrix.github.io/hexagram/)
+[![I Ching](https://img.shields.io/badge/I%20Ching-Website-663399?logo=book&logoColor=white)](https://tetramatrix.github.io/hexagram/)
 
 </td>
 <td width="50%">
